@@ -6,7 +6,7 @@ Estudio Ingeniería de Software en la Universidad Estatal de Milagro. Me gusta p
 
 **Busco oportunidades junior en desarrollo web y soporte de aplicaciones.** Estoy en Guayaquil, Ecuador, con disponibilidad para trabajar de forma presencial, híbrida o remota.
 
-[LinkedIn](https://www.linkedin.com/in/jhon-mor%C3%A1n/) · [Escríbeme por correo](mailto:jhonlmoranb@gmail.com)
+<a href="https://www.linkedin.com/in/jhon-mor%C3%A1n/"><img src="./assets/icons/linkedin.svg" width="26" height="26" align="absmiddle" alt=""> LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:jhonlmoranb@gmail.com"><img src="./assets/icons/gmail.svg" width="26" height="26" align="absmiddle" alt=""> Gmail</a>
 
 ## Proyectos destacados
 
@@ -22,8 +22,8 @@ Durante mis prácticas en la UNEMI trabajé en esta aplicación que evalúa la l
 
 | Área | Tecnologías |
 | --- | --- |
-| Diseño de interfaces | Figma |
-| Frontend | JavaScript, HTML5, CSS3, Bootstrap |
-| Backend | Python, Django |
-| Bases de datos | SQL, PostgreSQL, SQL Server, SQLite |
-| Desarrollo y soporte | Git, GitHub, Linux, Windows |
+| Diseño de interfaces | <img src="./assets/icons/figma.svg" width="26" height="26" align="absmiddle" alt=""> Figma |
+| Frontend | <img src="./assets/icons/javascript.svg" width="26" height="26" align="absmiddle" alt=""> JavaScript &nbsp; <img src="./assets/icons/html5.svg" width="26" height="26" align="absmiddle" alt=""> HTML5 &nbsp; <img src="./assets/icons/css3.svg" width="26" height="26" align="absmiddle" alt=""> CSS3 &nbsp; <img src="./assets/icons/bootstrap.svg" width="26" height="26" align="absmiddle" alt=""> Bootstrap |
+| Backend | <img src="./assets/icons/python.svg" width="26" height="26" align="absmiddle" alt=""> Python &nbsp; <img src="./assets/icons/django.svg" width="26" height="26" align="absmiddle" alt=""> Django |
+| Bases de datos | <img src="./assets/icons/sql.svg" width="26" height="26" align="absmiddle" alt=""> SQL &nbsp; <img src="./assets/icons/postgresql.svg" width="26" height="26" align="absmiddle" alt=""> PostgreSQL &nbsp; <img src="./assets/icons/microsoftsqlserver.svg" width="26" height="26" align="absmiddle" alt=""> SQL Server &nbsp; <img src="./assets/icons/sqlite.svg" width="26" height="26" align="absmiddle" alt=""> SQLite |
+| Desarrollo y soporte | <img src="./assets/icons/git.svg" width="26" height="26" align="absmiddle" alt=""> Git &nbsp; <img src="./assets/icons/github.svg" width="26" height="26" align="absmiddle" alt=""> GitHub &nbsp; <img src="./assets/icons/linux.svg" width="26" height="26" align="absmiddle" alt=""> Linux &nbsp; <img src="./assets/icons/windows11.svg" width="26" height="26" align="absmiddle" alt=""> Windows |
